@@ -1,0 +1,1 @@
+{"version":2,"defects":{"UserDiscounts\\Tests\\DiscountsTest::test_discount_application_and_usage_cap":8,"UserDiscounts\\Tests\\DiscountsTest::test_expired_and_inactive_are_ignored":8},"times":{"UserDiscounts\\Tests\\DiscountsTest::test_discount_application_and_usage_cap":0.115,"UserDiscounts\\Tests\\DiscountsTest::test_expired_and_inactive_are_ignored":0.014}}
